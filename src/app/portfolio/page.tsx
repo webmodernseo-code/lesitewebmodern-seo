@@ -43,7 +43,34 @@ interface PortfolioProject {
 
 // Les véritables réalisations avec captures HD
 const REAL_PROJECTS: PortfolioProject[] = [
-  // 1. Les Épices de Sulson (E-Commerce Gastronomique & Épicerie Fine)
+  // 1. Biali Raphaël (E-Commerce Éditorial, Mobile Money & Cockpit Admin)
+  {
+    id: 'biali-raphael',
+    type: 'web',
+    title: 'Biali Raphaël',
+    category: 'Édition, E-Commerce & Dashboard Admin',
+    description:
+      'Plateforme éditoriale et boutique en ligne multi-devises (EUR, USD, FCFA) dédiée aux ouvrages et enseignements de Raphaël Biali. Catalogue interactif, tunnel de paiement Europe & Afrique (Stripe, PayPal, Genius Pay Mobile Money) et cockpit d’administration sécurisé avec gestion des commandes, factures PDF et coffre-fort de clés API chiffré AES-256.',
+    image: '/images/portfolio/biali-hero.png',
+    galleryImages: [
+      '/images/portfolio/biali-hero.png',
+      '/images/portfolio/biali-livres.png',
+      '/images/portfolio/biali-produit.png',
+      '/images/portfolio/biali-checkout.png',
+      '/images/portfolio/biali-apropos.png',
+      '/images/portfolio/biali-admin-login.png',
+      '/images/portfolio/biali-admin-dashboard.png',
+      '/images/portfolio/biali-admin-integrations.png',
+      '/images/portfolio/biali-admin-security.png',
+    ],
+    metrics: [
+      { label: 'Paiements', value: 'Stripe, PayPal & Mobile Money' },
+      { label: 'Back-office', value: 'Admin + Audit AES-256' },
+    ],
+    tags: ['Next.js', 'Multi-devises FCFA/€/$', 'Mobile Money', 'Dashboard Admin'],
+  },
+
+  // 2. Les Épices de Sulson (E-Commerce Gastronomique & Épicerie Fine)
   {
     id: 'les-epices-de-sulson',
     type: 'web',
@@ -298,7 +325,7 @@ export default function PortfolioPage() {
                   : 'bg-gray-100/80 text-gray-600 hover:bg-gray-200/80 border border-gray-200/70'
               }`}
             >
-              Création Web & SaaS (6)
+              Création Web & SaaS ({REAL_PROJECTS.filter((p) => p.type === 'web').length})
             </button>
             <button
               onClick={() => setActiveFilter('seo')}
@@ -308,7 +335,7 @@ export default function PortfolioPage() {
                   : 'bg-gray-100/80 text-gray-600 hover:bg-gray-200/80 border border-gray-200/70'
               }`}
             >
-              Expertise & Référencement SEO (3)
+              Expertise & Référencement SEO ({REAL_PROJECTS.filter((p) => p.type === 'seo').length})
             </button>
           </div>
         </section>

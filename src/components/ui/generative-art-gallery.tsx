@@ -15,7 +15,26 @@ export interface GalleryProject {
 
 // Les projets réels et authentiques sans AUCUN nom de domaine
 const DEFAULT_PROJECTS: GalleryProject[] = [
-  // 1. Les Épices de Sulson (E-Commerce Gastronomique)
+  // 1. Biali Raphaël (Édition, E-Commerce & Dashboard Admin)
+  {
+    id: "biali-raphael",
+    title: "Biali Raphaël",
+    category: "Édition, E-Commerce & Dashboard Admin",
+    image: "/images/portfolio/biali-hero.png",
+    galleryImages: [
+      "/images/portfolio/biali-hero.png",
+      "/images/portfolio/biali-livres.png",
+      "/images/portfolio/biali-produit.png",
+      "/images/portfolio/biali-checkout.png",
+      "/images/portfolio/biali-apropos.png",
+      "/images/portfolio/biali-admin-login.png",
+      "/images/portfolio/biali-admin-dashboard.png",
+      "/images/portfolio/biali-admin-integrations.png",
+      "/images/portfolio/biali-admin-security.png",
+    ]
+  },
+
+  // 2. Les Épices de Sulson (E-Commerce Gastronomique)
   {
     id: "les-epices-de-sulson",
     title: "Les Épices de Sulson",

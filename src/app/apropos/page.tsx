@@ -184,12 +184,13 @@ export default function Page() {
   .wm-about-img {
     width: 100%;
     height: auto;
-    aspect-ratio: 4/5;
+    aspect-ratio: 3/4;
     object-fit: cover;
+    object-position: center;
     border-radius: 20px;
     display: block;
-    filter: grayscale(10%) contrast(102%);
-    border: 1px solid rgba(15, 15, 17, 0.05);
+    filter: contrast(102%) saturate(103%);
+    border: 1px solid rgba(15, 15, 17, 0.06);
   }
 
   .wm-about-image-deco {
@@ -530,8 +531,8 @@ export default function Page() {
       <div class="wm-about-image-column wm-about-photo-desktop">
         <div class="wm-about-image-wrapper">
           <!-- PHOTO DU FONDATEUR -->
-          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&h=750&q=80"
-            alt="Jean-Prosper MONE" class="wm-about-img">
+          <img src="/images/jean-prosper-mone.jpg"
+            alt="Jean-Prosper MONE — Fondateur de WebModernSEO" class="wm-about-img">
           <div class="wm-about-image-deco"></div>
         </div>
       </div>
@@ -560,8 +561,8 @@ export default function Page() {
           <div class="wm-about-image-wrapper">
             <!-- PHOTO DU FONDATEUR -->
             <img
-              src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&h=750&q=80"
-              alt="Jean-Prosper MONE" class="wm-about-img">
+              src="/images/jean-prosper-mone.jpg"
+              alt="Jean-Prosper MONE — Fondateur de WebModernSEO" class="wm-about-img">
             <div class="wm-about-image-deco"></div>
           </div>
         </div>

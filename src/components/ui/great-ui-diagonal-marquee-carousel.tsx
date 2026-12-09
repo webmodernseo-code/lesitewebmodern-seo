@@ -26,6 +26,16 @@ export interface DiagonalMarqueeCarouselProps {
 
 const DEFAULT_CARDS: CardItem[] = [
   {
+    id: 'biali-hero',
+    url: '/images/portfolio/biali-hero.png',
+    title: 'Biali Raphaël — Édition & Boutique',
+  },
+  {
+    id: 'biali-admin',
+    url: '/images/portfolio/biali-admin-dashboard.png',
+    title: 'Biali Raphaël — Admin Dashboard',
+  },
+  {
     id: 'aniq-overview',
     url: '/images/portfolio/aniq-ui-overview.png',
     title: 'Aniq-ui Analytics Dashboard',

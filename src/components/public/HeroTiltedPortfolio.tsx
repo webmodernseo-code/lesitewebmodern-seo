@@ -12,6 +12,12 @@ interface PortfolioMockup {
 
 const COLUMN_1: PortfolioMockup[] = [
   {
+    id: 'biali-hero',
+    title: 'Biali Raphaël',
+    tag: 'Édition & E-Commerce',
+    image: '/images/portfolio/biali-hero.png',
+  },
+  {
     id: 'food-studio',
     title: 'Food Studio',
     tag: 'Restauration & Commande',
@@ -44,6 +50,12 @@ const COLUMN_1: PortfolioMockup[] = [
 ];
 
 const COLUMN_2: PortfolioMockup[] = [
+  {
+    id: 'biali-admin',
+    title: 'Biali Raphaël — Admin',
+    tag: 'Cockpit & Paiements',
+    image: '/images/portfolio/biali-admin-dashboard.png',
+  },
   {
     id: 'epbomi-dons-en-ligne',
     title: 'EPBOMI — Dons',

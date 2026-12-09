@@ -22,6 +22,7 @@ const FOUNDER = {
   name: 'Jean-Prosper MONE',
   jobTitle: 'Fondateur',
   url: `${SITE_URL}/apropos`,
+  image: `${SITE_URL}/images/jean-prosper-mone.jpg`,
 };
 
 /**

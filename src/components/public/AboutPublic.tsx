@@ -300,14 +300,19 @@ export const AboutPublic: React.FC = () => {
         border-radius: 100px 16px 100px 16px;
         /* Coupe asymétrique inspirée de l'image */
         overflow: hidden;
-        background: rgba(0, 0, 0, 0.02);
-        border: 1px solid var(--border-subtle);
-        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
-        transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        background: linear-gradient(145deg, #f3f4f6 0%, #e5e7eb 100%);
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        box-shadow:
+            0 20px 44px -14px rgba(15, 23, 42, 0.14),
+            0 2px 6px rgba(15, 23, 42, 0.05),
+            inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+        transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+                    box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+                    border-color 0.4s ease;
         z-index: 1;
     }
 
-    /* Lueur orange et reflet de balayage */
+    /* Lueur studio et reflet de balayage soyeux */
     .presentation-img-wrapper::before {
         content: '';
         position: absolute;
@@ -317,10 +322,10 @@ export const AboutPublic: React.FC = () => {
         height: 100%;
         background: linear-gradient(90deg,
                 transparent,
-                rgba(255, 255, 255, 0.08),
+                rgba(255, 255, 255, 0.2),
                 transparent);
         transform: skewX(-25deg);
-        transition: 0.75s;
+        transition: left 0.8s cubic-bezier(0.16, 1, 0.3, 1);
         z-index: 2;
         pointer-events: none;
     }
@@ -329,7 +334,14 @@ export const AboutPublic: React.FC = () => {
         content: '';
         position: absolute;
         inset: 0;
-        background: linear-gradient(to top, rgba(26, 11, 2, 0.4) 0%, transparent 50%);
+        background: linear-gradient(
+            165deg,
+            rgba(255, 255, 255, 0.12) 0%,
+            transparent 38%,
+            rgba(15, 23, 42, 0.08) 100%
+        );
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.32);
+        border-radius: inherit;
         pointer-events: none;
         z-index: 2;
     }
@@ -338,17 +350,19 @@ export const AboutPublic: React.FC = () => {
         width: 100%;
         height: 100%;
         object-fit: cover;
+        object-position: center;
         display: block;
-        transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     /* Interactions sur l'image au survol de la colonne */
     .presentation-right:hover .presentation-img-wrapper {
-        transform: rotateY(-4deg) rotateX(2deg) translateY(-6px);
-        border-color: rgba(255, 107, 0, 0.25);
+        transform: rotateY(-3deg) rotateX(1.5deg) translateY(-6px);
+        border-color: rgba(232, 85, 0, 0.25);
         box-shadow:
-            0 30px 60px rgba(0, 0, 0, 0.6),
-            0 10px 30px rgba(255, 107, 0, 0.1);
+            0 28px 56px -14px rgba(15, 23, 42, 0.18),
+            0 10px 26px -8px rgba(232, 85, 0, 0.12),
+            inset 0 0 0 1px rgba(255, 255, 255, 0.55);
     }
 
     .presentation-right:hover .presentation-img-wrapper::before {
@@ -356,7 +370,7 @@ export const AboutPublic: React.FC = () => {
     }
 
     .presentation-right:hover .presentation-portrait {
-        transform: scale(1.05);
+        transform: scale(1.035);
     }
 
     .floating-toast {
@@ -720,8 +734,8 @@ export const AboutPublic: React.FC = () => {
             <!-- Wrapper image asymétrique -->
             <div class="presentation-img-wrapper">
                 <img class="presentation-portrait"
-                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&h=700&q=80"
-                    alt="WebModernSEO - Agence Web & SEO" loading="lazy">
+                    src="/images/jean-prosper-mone-accueil.jpg"
+                    alt="Jean-Prosper MONE — Fondateur de WebModernSEO" loading="lazy">
             </div>
 
             <!-- Toast Flottant 1 (Haut Droite) : Réactivité -->
