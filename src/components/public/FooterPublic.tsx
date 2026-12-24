@@ -42,7 +42,7 @@ export function FooterPublic() {
             <FooterLink href="/">Accueil</FooterLink><FooterLink href="/apropos">À propos</FooterLink><FooterLink href="/portfolio">Portfolio</FooterLink><FooterLink href="/blog">Blog</FooterLink>
           </FooterColumn>
           <FooterColumn id="footer-contact" title="Contact" open={openSection === 'contact'} onToggle={() => toggle('contact')} ariaExpanded={openSection === 'contact'}>
-            <div className="flex items-start gap-3"><Phone className="mt-0.5 h-[18px] w-[18px] shrink-0 text-brand-orange" /><a className={linkClass} href="tel:+33753887751">+33 7 53 88 77 51</a></div>
+            <div className="flex items-start gap-3"><Phone className="mt-0.5 h-[18px] w-[18px] shrink-0 text-brand-orange" /><a className={linkClass} href="tel:+33758418018">+33 7 58 41 80 18</a></div>
             <div className="flex items-start gap-3"><Mail className="mt-0.5 h-[18px] w-[18px] shrink-0 text-brand-orange" /><a className={linkClass} href="mailto:contact@webmodernseo.co">contact@webmodernseo.co</a></div>
             <div className="flex items-start gap-3 text-[0.95rem]"><Clock3 className="mt-0.5 h-[18px] w-[18px] shrink-0 text-brand-orange" /><span>Lundi - Vendredi<br />09h00 - 18h00</span></div>
           </FooterColumn>

@@ -33,11 +33,11 @@ export default function ContactPage() {
               </div>
               <span className="font-semibold text-black text-sm group-hover:text-[#ff4d00] transition-colors">contact@webmodernseo.co</span>
             </a>
-            <a href="tel:+33753887751" className="flex items-center gap-3 group">
+            <a href="tel:+33758418018" className="flex items-center gap-3 group">
               <div className="w-9 h-9 rounded-xl bg-zinc-50 border border-black/5 flex items-center justify-center text-[#ff4d00] shadow-sm shrink-0">
                 <Phone className="w-4 h-4" />
               </div>
-              <span className="font-semibold text-black text-sm group-hover:text-[#ff4d00] transition-colors">+33 7 53 88 77 51</span>
+              <span className="font-semibold text-black text-sm group-hover:text-[#ff4d00] transition-colors">+33 7 58 41 80 18</span>
             </a>
             <div className="pt-3 border-t border-black/5 text-xs text-[#5c5c64]">
               Lundi - Vendredi, 9h00 - 18h00

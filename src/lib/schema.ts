@@ -48,7 +48,7 @@ export function buildOrganizationSchema() {
     description:
       "Agence de création de sites internet sur-mesure, de référencement naturel (SEO) et d'acquisition de clients, intervenant à Grenoble, Paris, Lyon et Saint-Étienne.",
     email: 'contact@webmodernseo.co',
-    telephone: '+33753887751',
+    telephone: '+33758418018',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Grenoble',
@@ -262,7 +262,7 @@ export function buildLocalBusinessSchema({ name, description, slug, address }: L
     description,
     url: `${SITE_URL}/${slug}`,
     image: `${SITE_URL}/apple-icon.png`,
-    telephone: '+33753887751',
+    telephone: '+33758418018',
     address: {
       '@type': 'PostalAddress',
       addressLocality: address.addressLocality,
